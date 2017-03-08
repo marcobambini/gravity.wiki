@@ -6,6 +6,7 @@ Wiki is used to keep track of external projects related to Gravity and more gene
 **Syntax highlighters:**
 * VIM: to be added
 * VS Code: [https://marketplace.visualstudio.com/items?itemName=Dohxis.gravity](https://marketplace.visualstudio.com/items?itemName=Dohxis.gravity) 
+* BBEdit/TextWrangler: [https://github.com/marcobambini/bbedit-gravity](https://github.com/marcobambini/bbedit-gravity)
 
 **Packages:**
 * Arch Linux: [https://aur.archlinux.org/packages/gravity-lang-git/](https://aur.archlinux.org/packages/gravity-lang-git/)
