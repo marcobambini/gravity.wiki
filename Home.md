@@ -1,4 +1,4 @@
-Official documentation for the Gravity language is at [gravity-lang.org](http://gravity-lang.org).<br>
+Official documentation for the Gravity language is at [http://gravity-lang.org](http://gravity-lang.org).<br>
 More in-depth technical documentation about Gravity internals can be found at [here](https://marcobambini.github.io/gravity/internals/index.html).
 
 Wiki is used to keep track of external projects related to Gravity and more generally to its ecosystem. If your project doesn't fit into a predefined category, feel free to add a new one.
