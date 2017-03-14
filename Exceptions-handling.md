@@ -1,0 +1,1 @@
+This page should be used to continue the [discussion](https://github.com/marcobambini/gravity/issues/56) about Exception handling in Gravity.
