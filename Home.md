@@ -12,6 +12,7 @@ Wiki is used to keep track of external projects related to Gravity and more gene
 **Syntax highlighters:**
 * VIM: [https://github.com/hallzy/gravity.vim](https://github.com/hallzy/gravity.vim)
 * VS Code: [https://marketplace.visualstudio.com/items?itemName=Dohxis.gravity](https://marketplace.visualstudio.com/items?itemName=Dohxis.gravity) 
+* Atom: [https://atom.io/packages/language-gravity](https://atom.io/packages/language-gravity)
 * BBEdit/TextWrangler: [https://github.com/marcobambini/bbedit-gravity](https://github.com/marcobambini/bbedit-gravity)
 
 **Packages:**
