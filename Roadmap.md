@@ -3,7 +3,6 @@
 This document contains a draft roadmap for the features that will be implemented in the Gravity programming language.
 
 **To do in the short term:**
-* String interpolation (https://github.com/marcobambini/gravity/issues/45)
 * Eval method to the String class (https://github.com/marcobambini/gravity/issues/68)
 * REPL mode to Gravity executable (https://github.com/marcobambini/gravity/issues/55)
 * Runtime import capabilities (https://github.com/marcobambini/gravity/issues/85)
