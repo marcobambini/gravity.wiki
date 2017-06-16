@@ -17,3 +17,4 @@ Wiki is used to keep track of external projects related to Gravity and more gene
 
 **Packages:**
 * Arch Linux: [https://aur.archlinux.org/packages/gravity-lang-git/](https://aur.archlinux.org/packages/gravity-lang-git/)
+* OpenBSD: `pkg_add gravity`
