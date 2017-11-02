@@ -5,6 +5,7 @@ Wiki is used to keep track of external projects related to Gravity and more gene
 
 **Gravity code:**
 * [https://github.com/parro-it/gravity-func](https://github.com/parro-it/gravity-func)
+* [https://github.com/YurySolovyov/lo-gravity](https://github.com/YurySolovyov/lo-gravity)
 
 **Bindings:**
 * .NET: [https://github.com/cartman300/Gravity.NET](https://github.com/cartman300/Gravity.NET)
