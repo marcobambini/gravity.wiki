@@ -1,3 +1,5 @@
+[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://standwithukraine.pp.ua)
+
 Official documentation for the Gravity language is at [http://gravity-lang.org](http://gravity-lang.org).<br>
 More in-depth technical documentation about Gravity internals is being written and I hope to be able to publish all the docs soon.
 
